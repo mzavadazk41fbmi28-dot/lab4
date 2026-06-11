@@ -1,0 +1,40 @@
+
+.contact-section {
+    padding: 100px 0;
+    min-height: calc(100vh - 150px);
+    background: rgb(31,26,94);
+    background: linear-gradient(94deg, rgba(31,26,94,1) 0%, rgba(62,0,55,1) 50%);
+    color: #fff;
+}
+
+
+.contact-section h2 {
+    color: #fff;
+}
+
+.contact-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.contact-item {
+    text-align: center;
+    padding: 40px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    width: 320px;
+    background: rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+}
+.contact-item h3 {
+    color: #ccc;
+}
+
+.contact-item a {
+    color: #FF00F5;
+    font-weight: 700;
+}
